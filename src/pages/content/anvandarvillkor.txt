@@ -1,0 +1,60 @@
+path: anvandarvillkor.html
+title: Användarvillkor
+desc: Villkoren för att använda nostalgi.me: innehåll, upphovsrätt, postrar, köp av digitala produkter, ansvar, ångerrätt och tvister.
+h1: Användarvillkor
+lead: De här villkoren gäller när du besöker och använder nostalgi.me och när du köper digitala produkter från oss. Genom att använda sajten godkänner du villkoren.
+
+## Vem driver nostalgi.me
+nostalgi.me drivs av Eric Riikola i Göteborg som enskild näringsverksamhet. Du når oss på [kontakt@nostalgi.me](mailto:kontakt@nostalgi.me). Vi svarar normalt inom några dagar.
+
+## Innehållet är för nöje och allmän information
+Allt innehåll på nostalgi.me, som årtal, musik, händelser, priser, quiz och artiklar, är till för underhållning och allmän information. Vi gör vårt bästa för att uppgifterna ska stämma, men vi kan inte garantera att allt är fullständigt, korrekt eller aktuellt.
+
+Prisjämförelser och värden på kronor bygger på statistik från SCB och är ungefärliga uppskattningar. De ska inte användas som underlag för ekonomiska beslut, juridiska bedömningar eller liknande. Ser du något som är fel får du gärna höra av dig, så rättar vi det.
+
+## Upphovsrätt
+Texter, artiklar, quizfrågor, design, logotyper, bilder och postrar på nostalgi.me skyddas av upphovsrätt och tillhör nostalgi.me, om inget annat anges.
+
+Du får gärna:
+- läsa, dela länkar till och tipsa om våra sidor
+- citera kortare delar med tydlig källhänvisning och länk till nostalgi.me
+- skriva ut postrar som du skapat på sajten för eget, privat bruk
+
+Du får inte utan vårt skriftliga tillstånd:
+- kopiera hela artiklar eller större delar av innehållet till andra webbplatser, appar eller trycksaker
+- sälja, sprida eller använda innehållet eller postrarna i kommersiellt syfte
+- samla in innehållet automatiskt, till exempel med skrapningsverktyg, eller använda det för att träna AI-modeller
+
+## Postrar och quiz på sajten
+Postrarna du skapar med vårt verktyg är till för privat bruk, till exempel att skriva ut och hänga upp eller ge bort som present. Quizen är till för nöje, och resultat sparas inte hos oss.
+
+## Köp av digitala produkter
+Vi säljer digitala produkter, till exempel väggkonst och planerare att skriva ut. Köpen görs via Gumroad, och på sikt även via Etsy. Betalningen hanteras av plattformen, och plattformens egna köpvillkor gäller för själva betalningen. Vi får aldrig del av dina kortuppgifter.
+
+Produkterna levereras som filer, till exempel PNG och PDF, som du laddar ner direkt efter köpet. Inga fysiska varor skickas. Färger kan se något olika ut beroende på skärm, skrivare och papper.
+
+## Licens för köpta filer
+När du köper en digital produkt får du en personlig licens att använda filerna för privat bruk. Du får skriva ut dem så många gånger du vill för dig själv, din familj eller som en personlig present.
+
+Du får inte sälja, dela, ladda upp eller sprida filerna vidare, varken i originalform eller ändrade, och inte använda dem i kommersiellt syfte, till exempel för att trycka och sälja postrar, utan vårt skriftliga tillstånd. Upphovsrätten stannar hos oss.
+
+## Ångerrätt och reklamation
+Som konsument har du ångerrätt enligt lagen om distansavtal. För digitalt innehåll som levereras direkt upphör ångerrätten när nedladdningen har påbörjats, om du innan köpet har samtyckt till omedelbar leverans och fått veta att ångerrätten då går förlorad.
+
+Om en fil är trasig, inte går att öppna eller inte stämmer med beskrivningen, kontakta oss på [kontakt@nostalgi.me](mailto:kontakt@nostalgi.me). Då skickar vi en fungerande fil eller betalar tillbaka pengarna. Dina rättigheter enligt konsumentlagstiftningen påverkas aldrig av de här villkoren.
+
+## Annonser och länkar
+nostalgi.me visar annonser från Google AdSense och innehåller länkar till andra webbplatser, till exempel vår butik och sociala medier. Vi ansvarar inte för innehåll, produkter eller villkor på andra webbplatser eller i annonser som visas av tredje part. Hur vi hanterar cookies och personuppgifter står i vår [integritetspolicy](integritetspolicy.html).
+
+## Ansvarsbegränsning
+Sajten tillhandahålls i befintligt skick. Vi garanterar inte att den alltid fungerar, är fri från fel eller är tillgänglig utan avbrott, och vi kan ändra, flytta eller ta bort innehåll när som helst.
+
+I den utsträckning lagen tillåter ansvarar vi inte för indirekta skador eller förluster som uppstår när du använder sajten eller dess innehåll. Vårt sammanlagda ansvar vid köp av en digital produkt är begränsat till det belopp du betalade för produkten. Begränsningarna gäller inte om vi har orsakat skadan med uppsåt eller genom grov vårdslöshet, och de inskränker inte dina rättigheter som konsument.
+
+## Ändringar av villkoren
+Vi kan uppdatera villkoren, till exempel när sajten eller lagstiftningen förändras. Den senaste versionen finns alltid på den här sidan. Villkoren som gällde när du gjorde ett köp gäller för det köpet.
+
+## Tillämplig lag och tvister
+Svensk lag gäller för villkoren och för användningen av sajten. Om vi inte är överens försöker vi i första hand lösa det tillsammans, så hör av dig till oss först.
+
+Som konsument kan du också vända dig till Allmänna reklamationsnämnden (ARN), arn.se, och till din kommuns konsumentvägledning. Tvister som inte kan lösas på annat sätt prövas av allmän domstol i Sverige.

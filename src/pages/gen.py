@@ -9,7 +9,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">')
 ICON = '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 106%22%3E%3Cpath d=%22M10 100 A90 90 0 0 1 190 100 Z%22 fill=%22%23c8563f%22/%3E%3Cpath d=%22M50 100 A50 50 0 0 1 150 100 Z%22 fill=%22%23f2c66e%22/%3E%3C/svg%3E">'
 NAV = [("index.html", "Året du föddes"), ("artiklar/index.html", "Artiklar"), ("om.html", "Om"), ("kontakt.html", "Kontakt")]
-FOOT = [("index.html", "Startsida"), ("artiklar/index.html", "Artiklar"), ("om.html", "Om nostalgi.me"), ("kontakt.html", "Kontakt"), ("integritetspolicy.html", "Integritet och cookies")]
+FOOT = [("index.html", "Startsida"), ("artiklar/index.html", "Artiklar"), ("om.html", "Om nostalgi.me"), ("kontakt.html", "Kontakt"), ("integritetspolicy.html", "Integritet och cookies"), ("anvandarvillkor.html", "Användarvillkor")]
 
 def clean(u):
     """Cloudflare Pages serves om.html at /om and artiklar/index.html at /artiklar/."""
@@ -89,7 +89,7 @@ for f in sorted((PAGES / "content").glob("*.txt")):
         articles.append(m)
         main += (f'\n<div class="box"><strong>Sök ditt år</strong><p style="margin:6px 0 12px">Vill du veta mer om ett särskilt år? Skriv in det och se musik, händelser, priser och quiz.</p>'
                  f'<a class="btn" href="{rel("index.html", here)}#search">Till årssökningen</a></div>')
-    if here == "integritetspolicy.html":
+    if here in ("integritetspolicy.html", "anvandarvillkor.html"):
         main += '\n<p class="updated">Senast uppdaterad: november 2026.</p>'
     out = SITE / here; out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page(here, m["title"], m["desc"], main), encoding="utf-8"); written.append(here)
